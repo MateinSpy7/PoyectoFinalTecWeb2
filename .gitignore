@@ -3,3 +3,5 @@ dist
 server/db.json
 .vercel
 *.local
+
+.vercel
