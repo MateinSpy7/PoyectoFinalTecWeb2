@@ -224,7 +224,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
 .table th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); background: var(--bg-alt); white-space: nowrap; }
 .table tbody tr:hover { background: var(--bg-alt); }
 .table tbody tr:last-child td { border-bottom: none; }
-.actions { white-space: nowrap; display: flex; gap: 0.4rem; }
+.actions { display: flex; gap: 0.4rem; justify-content: flex-end; }
 .pagination { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-top: 1rem; flex-wrap: wrap; color: var(--muted); }
 .empty { text-align: center; padding: 3rem 1rem; color: var(--muted); background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius); }
 
@@ -303,8 +303,8 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
   .table tr { padding: 0.6rem 0; border-bottom: 2px solid var(--border); }
   .table td { display: flex; justify-content: space-between; gap: 1rem; border: none; padding: 0.35rem 1rem; text-align: right; }
   .table td::before { content: attr(data-label); font-weight: 600; color: var(--muted); text-align: left; }
-  .table td.actions { justify-content: flex-end; }
-  .table td.actions::before { content: none; }
+  .table td.actions-cell { justify-content: flex-end; }
+  .table td.actions-cell::before { content: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }

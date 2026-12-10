@@ -125,9 +125,11 @@ export default function AdminCoursesPage() {
                     <td data-label="Inicio">{formatDate(c.startDate)}</td>
                     <td data-label="Precio">{formatPrice(c.price)}</td>
                     <td data-label="Estado"><StatusBadge status={c.status} /></td>
-                    <td className="actions">
-                      <button type="button" className="icon-btn" onClick={() => setEditing(c)} aria-label={`Editar ${c.title}`} title="Editar"><Icon name="edit" size={18} /></button>
-                      <button type="button" className="icon-btn danger" onClick={() => setDeleting(c)} aria-label={`Eliminar ${c.title}`} title="Eliminar"><Icon name="trash" size={18} /></button>
+                    <td className="actions-cell">
+                      <div className="actions">
+                        <button type="button" className="icon-btn" onClick={() => setEditing(c)} aria-label={`Editar ${c.title}`} title="Editar"><Icon name="edit" size={18} /></button>
+                        <button type="button" className="icon-btn danger" onClick={() => setDeleting(c)} aria-label={`Eliminar ${c.title}`} title="Eliminar"><Icon name="trash" size={18} /></button>
+                      </div>
                     </td>
                   </tr>
                 ))}
