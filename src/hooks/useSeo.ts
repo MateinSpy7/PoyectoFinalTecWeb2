@@ -12,7 +12,7 @@ function setMeta(selector: string, attr: 'name' | 'property', key: string, conte
   el.setAttribute('content', content);
 }
 
-/** Título dinámico, meta description y Open Graph por página */
+/*titulo y meta description*/
 export function useSeo(title: string, description: string) {
   useEffect(() => {
     const full = `${title} | ${SITE}`;

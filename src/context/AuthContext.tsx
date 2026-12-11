@@ -15,7 +15,7 @@ interface AuthState {
 
 const AuthContext = createContext<AuthState | undefined>(undefined);
 
-/** Recupera la sesión persistida (si el token sigue vigente) */
+/** Recupera la sesión persistida si el token sigue vigente*/
 function restoreSession(): User | null {
   const token = localStorage.getItem(TOKEN_KEY);
   const raw = localStorage.getItem(USER_KEY);
@@ -44,7 +44,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return user;
   }, []);
 
-  // 401 desde el interceptor => sesión expirada
+  // 401 cuando la sesión expiro
   useEffect(() => {
     window.addEventListener(LOGOUT_EVENT, logout);
     return () => window.removeEventListener(LOGOUT_EVENT, logout);
@@ -65,7 +65,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }
 
-// eslint-disable-next-line react-refresh/only-export-components
 export function useAuth() {
   const ctx = useContext(AuthContext);
   if (!ctx) throw new Error('useAuth debe usarse dentro de AuthProvider');

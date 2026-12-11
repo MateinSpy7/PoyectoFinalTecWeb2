@@ -10,9 +10,9 @@ export default function Footer() {
         </div>
         <address className="footer-contact">
           <h2>Contacto</h2>
-          <p>📍 Av. Principal 123, Cochabamba, Bolivia</p>
-          <p>📞 +591 4 4000000</p>
-          <p>✉️ contacto@capacitapro.com</p>
+          <p>📍 Av. America 123, Cochabamba, Bolivia</p>
+          <p>📞 +591 4 4531753</p>
+          <p>✉️ mateinspy@capacitapro.com</p>
         </address>
       </div>
       <p className="footer-copy">© {new Date().getFullYear()} CapacitaPro. Proyecto Final — Tecnologías Web II.</p>

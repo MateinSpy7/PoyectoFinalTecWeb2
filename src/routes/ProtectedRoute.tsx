@@ -3,7 +3,6 @@ import { useAuth } from '../context/AuthContext';
 import type { Role } from '../types';
 
 interface Props {
-  /** Si se indica, solo ese rol puede acceder */
   role?: Role;
 }
 
